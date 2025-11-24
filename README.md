@@ -93,6 +93,17 @@ console.log(sum_to_n_c(100));  // 5050
 | B (Formula) | O(1) | O(1) | **All cases (optimal)** |
 | C (Recursive) | O(n) | O(n) | Educational purposes, small n |
 
+## Running the Project
+
+Install dependencies:
+
+```bash
+npm install
+
+Run directly with ts-node:
+npm run start
+```
+
 ## Recommendation
 
 **Use Implementation B (Mathematical Formula)** for production code as it provides:
